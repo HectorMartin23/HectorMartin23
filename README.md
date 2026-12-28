@@ -8,6 +8,8 @@ Fourth-year Double Degree student in Computer Engineering and Mathematics at Uni
 
 - **Acoplio** — my own B2B product for distributors: converting manufacturer price lists into ERP-ready data with verified extraction and an audit trail, so no price is invented and anything doubtful is flagged for review.
 - **n8n automations** — importable workflows for lead intake, document processing with human review, AI support triage and price-list monitoring: [n8n-automation-portfolio](https://github.com/HectorMartin23/n8n-automation-portfolio)
+- **Price-list API** — FastAPI service that validates price lists and compares versions, flagging increases, discontinued items and row-level errors: [price-list-api](https://github.com/HectorMartin23/price-list-api)
+- **Search agents lab** — A* and Minimax with alpha-beta pruning, with reproducible benchmarks: [search-agents-lab](https://github.com/HectorMartin23/search-agents-lab)
 
 ## Stack
 
